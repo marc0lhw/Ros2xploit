@@ -1,0 +1,130 @@
+=== ROS2xploit Menu ===
+0. Exit
+1. Scan active nodes and topics
+2. Get message types and fields
+3. Get message values of a topic
+4. Exploit Menu
+5. Labeling Menu
+=======================
+Select option: 5
+
+=== Label Options ===
+1. Set Parameters for Labeling
+2. Start Labeling
+3. Return to Main Menu
+=======================
+Select label option: 1
+Enter the target topic name: /cmd_vel
+
+=== ros2bag/ File List ===
+1. /home/wego/ros2xploit/ros2bag/limo_cmd_vel/limo_cmd_vel_0.db3
+2. /home/wego/ros2xploit/ros2bag/battery_test/battery_test_0.db3
+3. /home/wego/ros2xploit/ros2bag/cmd_vel_test/cmd_vel_test_0.db3
+4. /home/wego/ros2xploit/ros2bag/limo_normal/limo_normal_0.db3
+
+Enter the number of the file to use (0: exit): 1
+[*] Selected db3 file: /home/wego/ros2xploit/ros2bag/limo_cmd_vel/limo_cmd_vel_0.db3
+
+Enter the number of labeling method using injection timestamp: 
+1. Use timestamp, 2. Don't use timestamp: 2
+[*] labeling mode: Don't use injection timestamp file
+
+=== Label Options ===
+1. Set Parameters for Labeling
+2. Start Labeling
+3. Return to Main Menu
+=======================
+Select label option: 2
+[*] Start Labeling
+------------------------------------------------------
+  - topic_name:  /rosout
+  - topic_name:  /events/write_split
+  - topic_name:  /diagnostics
+  - topic_name:  /parameter_events
+  - topic_name:  /odometry/filtered
+  - topic_name:  /tf
+  - topic_name:  /clicked_point
+  - topic_name:  /initialpose
+  - topic_name:  /waypoints
+  - topic_name:  /global_costmap/global_costmap/transition_event
+  - topic_name:  /smoother_server/transition_event
+  - topic_name:  /planner_server/transition_event
+  - topic_name:  /particle_cloud
+  - topic_name:  /map_server/transition_event
+  - topic_name:  /local_costmap/local_costmap/transition_event
+  - topic_name:  /amcl_pose
+  - topic_name:  /map
+  - topic_name:  /amcl/transition_event
+  - topic_name:  /behavior_server/transition_event
+  - topic_name:  /joint_states
+  - topic_name:  /bt_navigator/transition_event
+  - topic_name:  /bond
+  - topic_name:  /controller_server/transition_event
+  - topic_name:  /scan
+  - topic_name:  /follow_waypoints/_action/status
+  - topic_name:  /smooth_path/_action/status
+  - topic_name:  /odom
+  - topic_name:  /navigate_through_poses/_action/status
+  - topic_name:  /robot_description
+  - topic_name:  /navigate_through_poses/_action/feedback
+  - topic_name:  /follow_path/_action/status
+  - topic_name:  /local_costmap/published_footprint
+  - topic_name:  /local_costmap/costmap_raw
+  - topic_name:  /navigate_to_pose/_action/feedback
+  - topic_name:  /local_costmap/costmap_updates
+  - topic_name:  /local_costmap/costmap
+  - topic_name:  /compute_path_through_poses/_action/feedback
+  - topic_name:  /local_plan
+  - topic_name:  /limo_status
+  - topic_name:  /follow_path/_action/feedback
+  - topic_name:  /global_costmap/costmap_raw
+  - topic_name:  /drive_on_heading/_action/feedback
+  - topic_name:  /global_costmap/costmap
+  - topic_name:  /spin/_action/status
+  - topic_name:  /spin/_action/feedback
+  - topic_name:  /compute_path_through_poses/_action/status
+  - topic_name:  /navigate_to_pose/_action/status
+  - topic_name:  /tf_static
+  - topic_name:  /evaluation
+  - topic_name:  /velocity_smoother/transition_event
+  - topic_name:  /plan
+  - topic_name:  /cost_cloud
+  - topic_name:  /drive_on_heading/_action/status
+  - topic_name:  /transformed_global_plan
+  - topic_name:  /wait/_action/status
+  - topic_name:  /compute_path_to_pose/_action/status
+  - topic_name:  /waypoint_follower/transition_event
+  - topic_name:  /global_costmap/published_footprint
+  - topic_name:  /backup/_action/feedback
+  - topic_name:  /cmd_vel_nav
+  - topic_name:  /backup/_action/status
+  - topic_name:  /global_costmap/costmap_updates
+  - topic_name:  /wait/_action/feedback
+  - topic_name:  /marker
+  - topic_name:  /follow_waypoints/_action/feedback
+  - topic_name:  /compute_path_to_pose/_action/feedback
+  - topic_name:  /smooth_path/_action/feedback
+  - topic_name:  /received_global_plan
+  - topic_name:  /imu
+  - topic_name:  /cmd_vel
+  - topic_name:  /plan_smoothed
+  - topic_name:  /camera/depth/camera_info
+  - topic_name:  /camera/color/image_raw
+  - topic_name:  /camera/depth_filter_status
+  - topic_name:  /camera/depth/image_raw
+  - topic_name:  /camera/color/camera_info
+  - topic_name:  /camera/depth/points
+  - topic_name:  /camera/depth_registered/points
+  - topic_name:  /behavior_tree_log
+  - topic_name:  /camera/depth_to_color
+  - topic_name:  /camera/ir/image_raw
+  - topic_name:  /camera/depth_to_ir
+  - topic_name:  /camera/ir/camera_info
+------------------------------------------------------
+[*] Number of topics: 			83
+[*] Target topic: 			/cmd_vel
+[*] Number of abnormal: 		449
+------------------------------------------------------
+[INFO] Labeling finishied!
+[*] labeled csv file: 	/home/wego/ros2xploit/ros2bag/limo_cmd_vel/limo_cmd_vel_0.csv
+[*] csv file size: 	3344272069 bytes (3265890.69 KB, 3189.35 MB)

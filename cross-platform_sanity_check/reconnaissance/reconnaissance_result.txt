@@ -1,0 +1,269 @@
+wego@ubuntu:~/ros2xploit$ python3 ros2xploit.py 
+
+=== ROS2xploit Menu ===
+0. Exit
+1. Scan active nodes and topics
+2. Get message types and fields
+3. Get message values of a topic
+4. Exploit Menu
+5. Labeling Menu
+=======================
+Select option: 1
+
+[INFO] Scanning active nodes and topics...
+
+=== Active Nodes and Their Topics ===
+
+Node: /launch_ros_47632
+  - Publishers: ['/parameter_events', '/rosout']
+  - Subscribers: None
+
+Node: /nav2_container
+  - Publishers: ['/rosout']
+  - Subscribers: ['/parameter_events']
+
+Node: /map_server
+  - Publishers: ['/bond', '/map', '/map_server/transition_event', '/parameter_events', '/rosout']
+  - Subscribers: ['/bond', '/parameter_events']
+
+Node: /controller_server
+  - Publishers: ['/bond', '/cmd_vel_nav', '/controller_server/transition_event', '/cost_cloud', '/evaluation', '/follow_path/_action/feedback', '/follow_path/_action/status', '/local_plan', '/marker', '/parameter_events', '/received_global_plan', '/rosout', '/transformed_global_plan']
+  - Subscribers: ['/bond', '/odometry/filtered', '/parameter_events', '/speed_limit']
+
+Node: /local_costmap/local_costmap
+  - Publishers: ['/local_costmap/costmap', '/local_costmap/costmap_raw', '/local_costmap/costmap_updates', '/local_costmap/local_costmap/transition_event', '/local_costmap/published_footprint', '/parameter_events', '/rosout']
+  - Subscribers: ['/local_costmap/footprint', '/parameter_events', '/scan']
+
+Node: /amcl
+  - Publishers: ['/amcl/transition_event', '/amcl_pose', '/bond', '/parameter_events', '/particle_cloud', '/rosout', '/tf']
+  - Subscribers: ['/bond', '/initialpose', '/map', '/parameter_events', '/scan']
+
+Node: /smoother_server
+  - Publishers: ['/bond', '/parameter_events', '/plan_smoothed', '/rosout', '/smooth_path/_action/feedback', '/smooth_path/_action/status', '/smoother_server/transition_event']
+  - Subscribers: ['/bond', '/global_costmap/costmap_raw', '/global_costmap/published_footprint', '/parameter_events']
+
+Node: /lifecycle_manager_localization
+  - Publishers: ['/bond', '/diagnostics', '/parameter_events', '/rosout']
+  - Subscribers: ['/bond', '/parameter_events']
+
+Node: /planner_server
+  - Publishers: ['/bond', '/compute_path_through_poses/_action/feedback', '/compute_path_through_poses/_action/status', '/compute_path_to_pose/_action/feedback', '/compute_path_to_pose/_action/status', '/parameter_events', '/plan', '/planner_server/transition_event', '/rosout']
+  - Subscribers: ['/bond', '/parameter_events']
+
+Node: /transform_listener_impl_ffff64002520
+  - Publishers: ['/rosout']
+  - Subscribers: ['/parameter_events', '/tf', '/tf_static']
+
+Node: /global_costmap/global_costmap
+  - Publishers: ['/global_costmap/costmap', '/global_costmap/costmap_raw', '/global_costmap/costmap_updates', '/global_costmap/global_costmap/transition_event', '/global_costmap/published_footprint', '/parameter_events', '/rosout']
+  - Subscribers: ['/global_costmap/footprint', '/map', '/parameter_events', '/scan']
+
+Node: /behavior_server
+  - Publishers: ['/backup/_action/feedback', '/backup/_action/status', '/behavior_server/transition_event', '/bond', '/cmd_vel', '/drive_on_heading/_action/feedback', '/drive_on_heading/_action/status', '/parameter_events', '/rosout', '/spin/_action/feedback', '/spin/_action/status', '/wait/_action/feedback', '/wait/_action/status']
+  - Subscribers: ['/bond', '/local_costmap/costmap_raw', '/local_costmap/published_footprint', '/parameter_events']
+
+Node: /bt_navigator
+  - Publishers: ['/bond', '/bt_navigator/transition_event', '/navigate_through_poses/_action/feedback', '/navigate_through_poses/_action/status', '/navigate_to_pose/_action/feedback', '/navigate_to_pose/_action/status', '/parameter_events', '/rosout']
+  - Subscribers: ['/bond', '/goal_pose', '/navigate_to_pose/_action/feedback', '/navigate_to_pose/_action/status', '/odometry/filtered', '/parameter_events', '/tf', '/tf_static']
+
+Node: /waypoint_follower
+  - Publishers: ['/bond', '/follow_waypoints/_action/feedback', '/follow_waypoints/_action/status', '/parameter_events', '/rosout', '/waypoint_follower/transition_event']
+  - Subscribers: ['/bond', '/navigate_to_pose/_action/feedback', '/navigate_to_pose/_action/status', '/parameter_events']
+
+Node: /velocity_smoother
+  - Publishers: ['/bond', '/cmd_vel', '/parameter_events', '/rosout', '/velocity_smoother/transition_event']
+  - Subscribers: ['/bond', '/cmd_vel_nav', '/parameter_events']
+
+Node: /lifecycle_manager_navigation
+  - Publishers: ['/bond', '/diagnostics', '/parameter_events', '/rosout']
+  - Subscribers: ['/bond', '/parameter_events']
+
+Node: /transform_listener_impl_ffff60004490
+  - Publishers: ['/rosout']
+  - Subscribers: ['/parameter_events', '/tf', '/tf_static']
+
+Node: /transform_listener_impl_ffff580044d0
+  - Publishers: ['/rosout']
+  - Subscribers: ['/parameter_events', '/tf', '/tf_static']
+
+Node: /transform_listener_impl_aaaaebcf4080
+  - Publishers: ['/rosout']
+  - Subscribers: ['/parameter_events', '/tf', '/tf_static']
+
+Node: /transform_listener_impl_ffff3c0023c0
+  - Publishers: ['/rosout']
+  - Subscribers: ['/parameter_events', '/tf', '/tf_static']
+
+Node: /bt_navigator_navigate_to_pose_rclcpp_node
+  - Publishers: ['/behavior_tree_log', '/parameter_events', '/rosout']
+  - Subscribers: ['/backup/_action/feedback', '/backup/_action/status', '/compute_path_to_pose/_action/feedback', '/compute_path_to_pose/_action/status', '/follow_path/_action/feedback', '/follow_path/_action/status', '/parameter_events', '/spin/_action/feedback', '/spin/_action/status', '/wait/_action/feedback', '/wait/_action/status']
+
+Node: /bt_navigator_navigate_through_poses_rclcpp_node
+  - Publishers: ['/behavior_tree_log', '/parameter_events', '/rosout']
+  - Subscribers: ['/backup/_action/feedback', '/backup/_action/status', '/compute_path_through_poses/_action/feedback', '/compute_path_through_poses/_action/status', '/follow_path/_action/feedback', '/follow_path/_action/status', '/parameter_events', '/spin/_action/feedback', '/spin/_action/status', '/wait/_action/feedback', '/wait/_action/status']
+
+Node: /rviz2
+  - Publishers: ['/clicked_point', '/initialpose', '/parameter_events', '/rosout']
+  - Subscribers: ['/downsampled_costmap', '/downsampled_costmap_updates', '/global_costmap/costmap', '/global_costmap/costmap_updates', '/global_costmap/voxel_marked_cloud', '/local_costmap/costmap', '/local_costmap/costmap_updates', '/local_costmap/published_footprint', '/local_costmap/voxel_marked_cloud', '/local_plan', '/map', '/map_updates', '/mobile_base/sensors/bumper_pointcloud', '/navigate_through_poses/_action/feedback', '/navigate_through_poses/_action/status', '/navigate_to_pose/_action/feedback', '/navigate_to_pose/_action/status', '/parameter_events', '/particle_cloud', '/plan', '/scan', '/waypoints']
+
+Node: /transform_listener_impl_aaaae3bedeb0
+  - Publishers: ['/rosout']
+  - Subscribers: ['/parameter_events', '/tf', '/tf_static']
+
+Node: /rviz_navigation_dialog_action_client
+  - Publishers: ['/parameter_events', '/rosout', '/waypoints']
+  - Subscribers: ['/follow_waypoints/_action/feedback', '/follow_waypoints/_action/status', '/navigate_through_poses/_action/feedback', '/navigate_through_poses/_action/status', '/navigate_to_pose/_action/feedback', '/navigate_to_pose/_action/status', '/parameter_events']
+
+Node: /launch_ros_46657
+  - Publishers: ['/parameter_events', '/rosout']
+  - Subscribers: ['/ydlidar_ros2_driver_node/transition_event']
+
+Node: /ros2xploit_recon_node
+  - Publishers: ['/parameter_events', '/rosout']
+  - Subscribers: None
+
+Node: /joint_state_publisher
+  - Publishers: ['/joint_states', '/parameter_events', '/rosout']
+  - Subscribers: ['/robot_description']
+
+Node: /robot_state_publisher
+  - Publishers: ['/parameter_events', '/robot_description', '/rosout', '/tf', '/tf_static']
+  - Subscribers: ['/joint_states', '/parameter_events']
+
+Node: /base_link_to_camera_mount
+  - Publishers: ['/parameter_events', '/rosout', '/tf_static']
+  - Subscribers: ['/parameter_events']
+
+Node: /camera_mount_to_roate
+  - Publishers: ['/parameter_events', '/rosout', '/tf_static']
+  - Subscribers: ['/parameter_events']
+
+Node: /rotate_to_camera_link
+  - Publishers: ['/parameter_events', '/rosout', '/tf_static']
+  - Subscribers: ['/parameter_events']
+
+Node: /limo/limo_base
+  - Publishers: ['/imu', '/limo_status', '/odom', '/parameter_events', '/rosout', '/tf']
+  - Subscribers: ['/cmd_vel', '/parameter_events']
+
+Node: /camera/camera_container
+  - Publishers: ['/rosout']
+  - Subscribers: ['/parameter_events']
+
+Node: /camera/camera
+  - Publishers: ['/camera/color/camera_info', '/camera/color/image_raw', '/camera/depth/camera_info', '/camera/depth/image_raw', '/camera/depth/points', '/camera/depth_filter_status', '/camera/depth_registered/points', '/camera/depth_to_color', '/camera/depth_to_ir', '/camera/ir/camera_info', '/camera/ir/image_raw', '/diagnostics', '/parameter_events', '/rosout', '/tf', '/tf_static']
+  - Subscribers: ['/parameter_events']
+
+Node: /ydlidar_ros2_driver_node
+  - Publishers: ['/parameter_events', '/rosout', '/scan']
+  - Subscribers: ['/parameter_events']
+
+Node: /ekf_filter_node_odom
+  - Publishers: ['/diagnostics', '/odometry/filtered', '/parameter_events', '/rosout', '/tf']
+  - Subscribers: ['/imu', '/odom', '/parameter_events', '/set_pose']
+
+Node: /transform_listener_impl_aaaafc58cb90
+  - Publishers: ['/rosout']
+  - Subscribers: ['/parameter_events', '/tf', '/tf_static']
+
+Node: /_ros2cli_daemon_0_8904f9b89b5344d294316e5515611dc6
+  - Publishers: ['/parameter_events', '/rosout']
+  - Subscribers: None
+=====================================
+
+=== Active Topics and Types ===
+ - Topic: /amcl/transition_event , Type: lifecycle_msgs/msg/TransitionEvent
+ - Topic: /amcl_pose , Type: geometry_msgs/msg/PoseWithCovarianceStamped
+ - Topic: /backup/_action/feedback , Type: nav2_msgs/action/BackUp_FeedbackMessage
+ - Topic: /backup/_action/status , Type: action_msgs/msg/GoalStatusArray
+ - Topic: /behavior_server/transition_event , Type: lifecycle_msgs/msg/TransitionEvent
+ - Topic: /behavior_tree_log , Type: nav2_msgs/msg/BehaviorTreeLog
+ - Topic: /bond , Type: bond/msg/Status
+ - Topic: /bt_navigator/transition_event , Type: lifecycle_msgs/msg/TransitionEvent
+ - Topic: /camera/color/camera_info , Type: sensor_msgs/msg/CameraInfo
+ - Topic: /camera/color/image_raw , Type: sensor_msgs/msg/Image
+ - Topic: /camera/depth/camera_info , Type: sensor_msgs/msg/CameraInfo
+ - Topic: /camera/depth/image_raw , Type: sensor_msgs/msg/Image
+ - Topic: /camera/depth/points , Type: sensor_msgs/msg/PointCloud2
+ - Topic: /camera/depth_filter_status , Type: std_msgs/msg/String
+ - Topic: /camera/depth_registered/points , Type: sensor_msgs/msg/PointCloud2
+ - Topic: /camera/depth_to_color , Type: orbbec_camera_msgs/msg/Extrinsics
+ - Topic: /camera/depth_to_ir , Type: orbbec_camera_msgs/msg/Extrinsics
+ - Topic: /camera/ir/camera_info , Type: sensor_msgs/msg/CameraInfo
+ - Topic: /camera/ir/image_raw , Type: sensor_msgs/msg/Image
+ - Topic: /clicked_point , Type: geometry_msgs/msg/PointStamped
+ - Topic: /cmd_vel , Type: geometry_msgs/msg/Twist
+ - Topic: /cmd_vel_nav , Type: geometry_msgs/msg/Twist
+ - Topic: /compute_path_through_poses/_action/feedback , Type: nav2_msgs/action/ComputePathThroughPoses_FeedbackMessage
+ - Topic: /compute_path_through_poses/_action/status , Type: action_msgs/msg/GoalStatusArray
+ - Topic: /compute_path_to_pose/_action/feedback , Type: nav2_msgs/action/ComputePathToPose_FeedbackMessage
+ - Topic: /compute_path_to_pose/_action/status , Type: action_msgs/msg/GoalStatusArray
+ - Topic: /controller_server/transition_event , Type: lifecycle_msgs/msg/TransitionEvent
+ - Topic: /cost_cloud , Type: sensor_msgs/msg/PointCloud2
+ - Topic: /diagnostics , Type: diagnostic_msgs/msg/DiagnosticArray
+ - Topic: /downsampled_costmap , Type: nav_msgs/msg/OccupancyGrid
+ - Topic: /downsampled_costmap_updates , Type: map_msgs/msg/OccupancyGridUpdate
+ - Topic: /drive_on_heading/_action/feedback , Type: nav2_msgs/action/DriveOnHeading_FeedbackMessage
+ - Topic: /drive_on_heading/_action/status , Type: action_msgs/msg/GoalStatusArray
+ - Topic: /evaluation , Type: dwb_msgs/msg/LocalPlanEvaluation
+ - Topic: /follow_path/_action/feedback , Type: nav2_msgs/action/FollowPath_FeedbackMessage
+ - Topic: /follow_path/_action/status , Type: action_msgs/msg/GoalStatusArray
+ - Topic: /follow_waypoints/_action/feedback , Type: nav2_msgs/action/FollowWaypoints_FeedbackMessage
+ - Topic: /follow_waypoints/_action/status , Type: action_msgs/msg/GoalStatusArray
+ - Topic: /global_costmap/costmap , Type: nav_msgs/msg/OccupancyGrid
+ - Topic: /global_costmap/costmap_raw , Type: nav2_msgs/msg/Costmap
+ - Topic: /global_costmap/costmap_updates , Type: map_msgs/msg/OccupancyGridUpdate
+ - Topic: /global_costmap/footprint , Type: geometry_msgs/msg/Polygon
+ - Topic: /global_costmap/global_costmap/transition_event , Type: lifecycle_msgs/msg/TransitionEvent
+ - Topic: /global_costmap/published_footprint , Type: geometry_msgs/msg/PolygonStamped
+ - Topic: /global_costmap/voxel_marked_cloud , Type: sensor_msgs/msg/PointCloud2
+ - Topic: /goal_pose , Type: geometry_msgs/msg/PoseStamped
+ - Topic: /imu , Type: sensor_msgs/msg/Imu
+ - Topic: /initialpose , Type: geometry_msgs/msg/PoseWithCovarianceStamped
+ - Topic: /joint_states , Type: sensor_msgs/msg/JointState
+ - Topic: /limo_status , Type: limo_msgs/msg/LimoStatus
+ - Topic: /local_costmap/costmap , Type: nav_msgs/msg/OccupancyGrid
+ - Topic: /local_costmap/costmap_raw , Type: nav2_msgs/msg/Costmap
+ - Topic: /local_costmap/costmap_updates , Type: map_msgs/msg/OccupancyGridUpdate
+ - Topic: /local_costmap/footprint , Type: geometry_msgs/msg/Polygon
+ - Topic: /local_costmap/local_costmap/transition_event , Type: lifecycle_msgs/msg/TransitionEvent
+ - Topic: /local_costmap/published_footprint , Type: geometry_msgs/msg/PolygonStamped
+ - Topic: /local_costmap/voxel_marked_cloud , Type: sensor_msgs/msg/PointCloud2
+ - Topic: /local_plan , Type: nav_msgs/msg/Path
+ - Topic: /map , Type: nav_msgs/msg/OccupancyGrid
+ - Topic: /map_server/transition_event , Type: lifecycle_msgs/msg/TransitionEvent
+ - Topic: /map_updates , Type: map_msgs/msg/OccupancyGridUpdate
+ - Topic: /marker , Type: visualization_msgs/msg/MarkerArray
+ - Topic: /mobile_base/sensors/bumper_pointcloud , Type: sensor_msgs/msg/PointCloud2
+ - Topic: /navigate_through_poses/_action/feedback , Type: nav2_msgs/action/NavigateThroughPoses_FeedbackMessage
+ - Topic: /navigate_through_poses/_action/status , Type: action_msgs/msg/GoalStatusArray
+ - Topic: /navigate_to_pose/_action/feedback , Type: nav2_msgs/action/NavigateToPose_FeedbackMessage
+ - Topic: /navigate_to_pose/_action/status , Type: action_msgs/msg/GoalStatusArray
+ - Topic: /odom , Type: nav_msgs/msg/Odometry
+ - Topic: /odometry/filtered , Type: nav_msgs/msg/Odometry
+ - Topic: /parameter_events , Type: rcl_interfaces/msg/ParameterEvent
+ - Topic: /particle_cloud , Type: nav2_msgs/msg/ParticleCloud
+ - Topic: /plan , Type: nav_msgs/msg/Path
+ - Topic: /plan_smoothed , Type: nav_msgs/msg/Path
+ - Topic: /planner_server/transition_event , Type: lifecycle_msgs/msg/TransitionEvent
+ - Topic: /received_global_plan , Type: nav_msgs/msg/Path
+ - Topic: /robot_description , Type: std_msgs/msg/String
+ - Topic: /rosout , Type: rcl_interfaces/msg/Log
+ - Topic: /scan , Type: sensor_msgs/msg/LaserScan
+ - Topic: /set_pose , Type: geometry_msgs/msg/PoseWithCovarianceStamped
+ - Topic: /smooth_path/_action/feedback , Type: nav2_msgs/action/SmoothPath_FeedbackMessage
+ - Topic: /smooth_path/_action/status , Type: action_msgs/msg/GoalStatusArray
+ - Topic: /smoother_server/transition_event , Type: lifecycle_msgs/msg/TransitionEvent
+ - Topic: /speed_limit , Type: nav2_msgs/msg/SpeedLimit
+ - Topic: /spin/_action/feedback , Type: nav2_msgs/action/Spin_FeedbackMessage
+ - Topic: /spin/_action/status , Type: action_msgs/msg/GoalStatusArray
+ - Topic: /tf , Type: tf2_msgs/msg/TFMessage
+ - Topic: /tf_static , Type: tf2_msgs/msg/TFMessage
+ - Topic: /transformed_global_plan , Type: nav_msgs/msg/Path
+ - Topic: /velocity_smoother/transition_event , Type: lifecycle_msgs/msg/TransitionEvent
+ - Topic: /wait/_action/feedback , Type: nav2_msgs/action/Wait_FeedbackMessage
+ - Topic: /wait/_action/status , Type: action_msgs/msg/GoalStatusArray
+ - Topic: /waypoint_follower/transition_event , Type: lifecycle_msgs/msg/TransitionEvent
+ - Topic: /waypoints , Type: visualization_msgs/msg/MarkerArray
+ - Topic: /ydlidar_ros2_driver_node/transition_event , Type: lifecycle_msgs/msg/TransitionEvent
+===============================

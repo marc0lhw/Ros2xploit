@@ -1,0 +1,93 @@
+$ ros2 bag info limo_normal/
+
+Files:             limo_normal_0.db3
+Bag size:          1.1 GiB
+Storage id:        sqlite3
+Duration:          15.781s
+Start:             Nov 22 2023 10:46:34.53 (1700617594.53)
+End:               Nov 22 2023 10:46:49.835 (1700617609.835)
+Messages:          6901
+Topic information: Topic: /robot_description | Type: std_msgs/msg/String | Count: 1 | Serialization Format: cdr
+                   Topic: /odom | Type: nav_msgs/msg/Odometry | Count: 517 | Serialization Format: cdr
+                   Topic: /imu | Type: sensor_msgs/msg/Imu | Count: 1234 | Serialization Format: cdr
+                   Topic: /limo_status | Type: limo_msgs/msg/LimoStatus | Count: 15 | Serialization Format: cdr
+                   Topic: /bt_navigator/transition_event | Type: lifecycle_msgs/msg/TransitionEvent | Count: 0 | Serialization Format: cdr
+                   Topic: /global_costmap/published_footprint | Type: geometry_msgs/msg/PolygonStamped | Count: 7 | Serialization Format: cdr
+                   Topic: /cost_cloud | Type: sensor_msgs/msg/PointCloud2 | Count: 0 | Serialization Format: cdr
+                   Topic: /backup/_action/feedback | Type: nav2_msgs/action/BackUp_FeedbackMessage | Count: 0 | Serialization Format: cdr
+                   Topic: /amcl_pose | Type: geometry_msgs/msg/PoseWithCovarianceStamped | Count: 12 | Serialization Format: cdr
+                   Topic: /local_plan | Type: nav_msgs/msg/Path | Count: 198 | Serialization Format: cdr
+                   Topic: /compute_path_to_pose/_action/status | Type: action_msgs/msg/GoalStatusArray | Count: 19 | Serialization Format: cdr
+                   Topic: /follow_path/_action/feedback | Type: nav2_msgs/action/FollowPath_FeedbackMessage | Count: 204 | Serialization Format: cdr
+                   Topic: /drive_on_heading/_action/status | Type: action_msgs/msg/GoalStatusArray | Count: 0 | Serialization Format: cdr
+                   Topic: /received_global_plan | Type: nav_msgs/msg/Path | Count: 206 | Serialization Format: cdr
+                   Topic: /drive_on_heading/_action/feedback | Type: nav2_msgs/action/DriveOnHeading_FeedbackMessage | Count: 0 | Serialization Format: cdr
+                   Topic: /smoother_server/transition_event | Type: lifecycle_msgs/msg/TransitionEvent | Count: 0 | Serialization Format: cdr
+                   Topic: /camera/depth_filter_status | Type: std_msgs/msg/String | Count: 1 | Serialization Format: cdr
+                   Topic: /navigate_through_poses/_action/status | Type: action_msgs/msg/GoalStatusArray | Count: 0 | Serialization Format: cdr
+                   Topic: /camera/ir/image_raw | Type: sensor_msgs/msg/Image | Count: 196 | Serialization Format: cdr
+                   Topic: /behavior_tree_log | Type: nav2_msgs/msg/BehaviorTreeLog | Count: 27 | Serialization Format: cdr
+                   Topic: /map_server/transition_event | Type: lifecycle_msgs/msg/TransitionEvent | Count: 0 | Serialization Format: cdr
+                   Topic: /joint_states | Type: sensor_msgs/msg/JointState | Count: 152 | Serialization Format: cdr
+                   Topic: /events/write_split | Type: rosbag2_interfaces/msg/WriteSplitEvent | Count: 0 | Serialization Format: cdr
+                   Topic: /wait/_action/status | Type: action_msgs/msg/GoalStatusArray | Count: 1 | Serialization Format: cdr
+                   Topic: /initialpose | Type: geometry_msgs/msg/PoseWithCovarianceStamped | Count: 0 | Serialization Format: cdr
+                   Topic: /behavior_server/transition_event | Type: lifecycle_msgs/msg/TransitionEvent | Count: 0 | Serialization Format: cdr
+                   Topic: /local_costmap/costmap | Type: nav_msgs/msg/OccupancyGrid | Count: 17 | Serialization Format: cdr
+                   Topic: /waypoints | Type: visualization_msgs/msg/MarkerArray | Count: 2 | Serialization Format: cdr
+                   Topic: /rosout | Type: rcl_interfaces/msg/Log | Count: 18 | Serialization Format: cdr
+                   Topic: /spin/_action/feedback | Type: nav2_msgs/action/Spin_FeedbackMessage | Count: 0 | Serialization Format: cdr
+                   Topic: /camera/ir/camera_info | Type: sensor_msgs/msg/CameraInfo | Count: 216 | Serialization Format: cdr
+                   Topic: /backup/_action/status | Type: action_msgs/msg/GoalStatusArray | Count: 1 | Serialization Format: cdr
+                   Topic: /spin/_action/status | Type: action_msgs/msg/GoalStatusArray | Count: 1 | Serialization Format: cdr
+                   Topic: /odometry/filtered | Type: nav_msgs/msg/Odometry | Count: 431 | Serialization Format: cdr
+                   Topic: /parameter_events | Type: rcl_interfaces/msg/ParameterEvent | Count: 0 | Serialization Format: cdr
+                   Topic: /camera/depth_registered/points | Type: sensor_msgs/msg/PointCloud2 | Count: 124 | Serialization Format: cdr
+                   Topic: /evaluation | Type: dwb_msgs/msg/LocalPlanEvaluation | Count: 199 | Serialization Format: cdr
+                   Topic: /velocity_smoother/transition_event | Type: lifecycle_msgs/msg/TransitionEvent | Count: 0 | Serialization Format: cdr
+                   Topic: /cmd_vel_nav | Type: geometry_msgs/msg/Twist | Count: 203 | Serialization Format: cdr
+                   Topic: /camera/depth/image_raw | Type: sensor_msgs/msg/Image | Count: 0 | Serialization Format: cdr
+                   Topic: /camera/depth/points | Type: sensor_msgs/msg/PointCloud2 | Count: 141 | Serialization Format: cdr
+                   Topic: /clicked_point | Type: geometry_msgs/msg/PointStamped | Count: 0 | Serialization Format: cdr
+                   Topic: /camera/color/camera_info | Type: sensor_msgs/msg/CameraInfo | Count: 172 | Serialization Format: cdr
+                   Topic: /particle_cloud | Type: nav2_msgs/msg/ParticleCloud | Count: 11 | Serialization Format: cdr
+                   Topic: /camera/color/image_raw | Type: sensor_msgs/msg/Image | Count: 151 | Serialization Format: cdr
+                   Topic: /tf | Type: tf2_msgs/msg/TFMessage | Count: 248 | Serialization Format: cdr
+                   Topic: /bond | Type: bond/msg/Status | Count: 1313 | Serialization Format: cdr
+                   Topic: /compute_path_to_pose/_action/feedback | Type: nav2_msgs/action/ComputePathToPose_FeedbackMessage | Count: 0 | Serialization Format: cdr
+                   Topic: /camera/depth_to_color | Type: orbbec_camera_msgs/msg/Extrinsics | Count: 1 | Serialization Format: cdr
+                   Topic: /compute_path_through_poses/_action/status | Type: action_msgs/msg/GoalStatusArray | Count: 0 | Serialization Format: cdr
+                   Topic: /waypoint_follower/transition_event | Type: lifecycle_msgs/msg/TransitionEvent | Count: 0 | Serialization Format: cdr
+                   Topic: /transformed_global_plan | Type: nav_msgs/msg/Path | Count: 199 | Serialization Format: cdr
+                   Topic: /map | Type: nav_msgs/msg/OccupancyGrid | Count: 1 | Serialization Format: cdr
+                   Topic: /amcl/transition_event | Type: lifecycle_msgs/msg/TransitionEvent | Count: 0 | Serialization Format: cdr
+                   Topic: /tf_static | Type: tf2_msgs/msg/TFMessage | Count: 4 | Serialization Format: cdr
+                   Topic: /diagnostics | Type: diagnostic_msgs/msg/DiagnosticArray | Count: 59 | Serialization Format: cdr
+                   Topic: /navigate_to_pose/_action/status | Type: action_msgs/msg/GoalStatusArray | Count: 3 | Serialization Format: cdr
+                   Topic: /controller_server/transition_event | Type: lifecycle_msgs/msg/TransitionEvent | Count: 0 | Serialization Format: cdr
+                   Topic: /follow_path/_action/status | Type: action_msgs/msg/GoalStatusArray | Count: 17 | Serialization Format: cdr
+                   Topic: /navigate_through_poses/_action/feedback | Type: nav2_msgs/action/NavigateThroughPoses_FeedbackMessage | Count: 0 | Serialization Format: cdr
+                   Topic: /local_costmap/published_footprint | Type: geometry_msgs/msg/PolygonStamped | Count: 30 | Serialization Format: cdr
+                   Topic: /local_costmap/local_costmap/transition_event | Type: lifecycle_msgs/msg/TransitionEvent | Count: 0 | Serialization Format: cdr
+                   Topic: /local_costmap/costmap_raw | Type: nav2_msgs/msg/Costmap | Count: 17 | Serialization Format: cdr
+                   Topic: /navigate_to_pose/_action/feedback | Type: nav2_msgs/action/NavigateToPose_FeedbackMessage | Count: 124 | Serialization Format: cdr
+                   Topic: /local_costmap/costmap_updates | Type: map_msgs/msg/OccupancyGridUpdate | Count: 0 | Serialization Format: cdr
+                   Topic: /camera/depth/camera_info | Type: sensor_msgs/msg/CameraInfo | Count: 0 | Serialization Format: cdr
+                   Topic: /global_costmap/global_costmap/transition_event | Type: lifecycle_msgs/msg/TransitionEvent | Count: 0 | Serialization Format: cdr
+                   Topic: /planner_server/transition_event | Type: lifecycle_msgs/msg/TransitionEvent | Count: 0 | Serialization Format: cdr
+                   Topic: /global_costmap/costmap_updates | Type: map_msgs/msg/OccupancyGridUpdate | Count: 0 | Serialization Format: cdr
+                   Topic: /global_costmap/costmap | Type: nav_msgs/msg/OccupancyGrid | Count: 5 | Serialization Format: cdr
+                   Topic: /global_costmap/costmap_raw | Type: nav2_msgs/msg/Costmap | Count: 5 | Serialization Format: cdr
+                   Topic: /scan | Type: sensor_msgs/msg/LaserScan | Count: 132 | Serialization Format: cdr
+                   Topic: /follow_waypoints/_action/status | Type: action_msgs/msg/GoalStatusArray | Count: 0 | Serialization Format: cdr
+                   Topic: /smooth_path/_action/status | Type: action_msgs/msg/GoalStatusArray | Count: 0 | Serialization Format: cdr
+                   Topic: /plan | Type: nav_msgs/msg/Path | Count: 9 | Serialization Format: cdr
+                   Topic: /compute_path_through_poses/_action/feedback | Type: nav2_msgs/action/ComputePathThroughPoses_FeedbackMessage | Count: 0 | Serialization Format: cdr
+                   Topic: /smooth_path/_action/feedback | Type: nav2_msgs/action/SmoothPath_FeedbackMessage | Count: 0 | Serialization Format: cdr
+                   Topic: /plan_smoothed | Type: nav_msgs/msg/Path | Count: 0 | Serialization Format: cdr
+                   Topic: /cmd_vel | Type: geometry_msgs/msg/Twist | Count: 57 | Serialization Format: cdr
+                   Topic: /camera/depth_to_ir | Type: orbbec_camera_msgs/msg/Extrinsics | Count: 1 | Serialization Format: cdr
+                   Topic: /marker | Type: visualization_msgs/msg/MarkerArray | Count: 199 | Serialization Format: cdr
+                   Topic: /follow_waypoints/_action/feedback | Type: nav2_msgs/action/FollowWaypoints_FeedbackMessage | Count: 0 | Serialization Format: cdr
+                   Topic: /wait/_action/feedback | Type: nav2_msgs/action/Wait_FeedbackMessage | Count: 0 | Serialization Format: cdr
+
